@@ -58,6 +58,7 @@ Three claims are kept apart on purpose here, because they are not the same thing
 
 Tools that work on Blood code without being written in it. Each entry says what the tool is written in; none of these is a Blood program.
 
+- [blood-anything (medlabib)](https://github.com/medlabib/bloodanything) - Incremental migration harness that ports Python, TypeScript, JavaScript, and Go code to Blood via C ABI or WebAssembly bridges, with effect replay, fuzzing, a five-stage verifier, and an MCP 2.0 server; written in Rust.
 - [blood-builder](https://github.com/sumeetingenuity/blood-builder) - Plans a Blood app on a visual canvas, checks its types, effects and state machines before generating Blood 0.0.26 source, and offers the same operations to agents over MCP; written in Node.js with no dependencies.
 
 ## Browsers and rendering
